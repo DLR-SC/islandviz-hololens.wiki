@@ -5,8 +5,7 @@
 * link:architecture[Architecture]
 
 = Development process
-* link:vc-issue-management[Version control & Issue management]
-* link:branching-model[Branching model]
+* link:dev-contrib[Development & Contribution]
 
 = Discussions
 
