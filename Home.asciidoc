@@ -1,0 +1,19 @@
+= Project documentation
+
+* https://wiki.dlr.de/display/SC/Island-viz[DLR confluence wiki]
+* link:goals[Goals]
+* link:architecture[Architecture]
+
+= Development process
+* link:vc-issue-management[Version control & Issue management]
+* link:branching-model[Branching model]
+
+= Discussions
+
+= References
+
+* https://elib.dlr.de/105575/1/Masterarbeit_MarquardtTobias.pdf[Extraktion und Visualisierung von Beziehungen und Abhängigkeiten zwischen Komponenten großer Softwareprojekte (Full report)]
+* https://elib.dlr.de/114045/1/interactive-visualization-software-PREPRINT.pdf[Interactive Visualization of Software Components with Virtual Reality Headsets]
+* http://cg.web.th-koeln.de/wp-content/uploads/2018/03/ImmersiveExplorationOSGI_ieee-vr-poster.pdf[Immersive Exploration of OSGi-based Software Systems in Virtual Reality]
+* https://elib.dlr.de/116553/1/MasterThesis_Martin_Misiak.pdf[Immersive Exploration of OSGi Based Software Architectures in Virtual Reality (Full report)]
+* https://link.springer.com/chapter/10.1007/978-3-319-91581-4_13[Visualizing Software Architectures in Virtual Reality with an Island Metaphor]
