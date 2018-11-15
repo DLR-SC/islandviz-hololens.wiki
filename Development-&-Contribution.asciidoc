@@ -1,0 +1,23 @@
+== Branching model
+
+It is highly recommended to follow this https://nvie.com/posts/a-successful-git-branching-model[A successful git branching model] workflow for development.
+
+=== Branches:
+* master : default, main branch
+* develop : All the developments happen in this branch
+* feature-branch : Naming convention is custom, usually referring to a certain issue or a feature (if possible, with the issue number) e.g: `12-multiple-interaction`
+* release : release branch opens when the features are implemented and ready for release, thus minor bug fixes is done there
+* hot-fix : hot-fix branch is to fix any bug in the `master` itself
+
+== Contribution
+
+Contributions are highly encouraged. In case of feature or bug, create an issue to be discussed with the Owners of this repository.
+
+=== Pull request process
+
+* Select an existing issue or create your own issue
+* Assign yourself the issue
+* Fork the repository into your own GitHub account.
+* Create a Pull Request with a description of the changes.
+* Core contributors review the contribution and suggest feedbacks if needed
+* The contribution will be merged accordingly
