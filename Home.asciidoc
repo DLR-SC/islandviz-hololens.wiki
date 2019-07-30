@@ -3,8 +3,8 @@
 * https://wiki.dlr.de/display/SC/Island-viz[DLR confluence wiki]
 * link:goals[Goals]
 * link:architecture[Architecture]
-* link:input[Input Handling]
-* link:sharing[Sharing Service]
+* link:input-handling[Input Handling]
+* link:sharing[Sharing]
 
 = Development process
 * link:Development-&-Contribution[Development & Contribution]
