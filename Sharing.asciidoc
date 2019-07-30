@@ -1,1 +1,1 @@
-Download the Mixed Reality Toolkit https://github.com/microsoft/MixedRealityToolkitUnity/tree/htk_release/External/HoloToolkit/Sharing/Server[Sharing Service]
+Download the Mixed Reality Toolkit https://github.com/microsoft/MixedRealityToolkit-Unity/tree/htk_release/External/HoloToolkit/Sharing/Server[Sharing Service]
