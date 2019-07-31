@@ -79,6 +79,8 @@ The `GestureInputListener` is responsible for managing active gesture sources, e
 
 GS2 = Gesture Source Two
 </sub>
+<br/>
+You can choose to process gesture input data in a custom way by checking the ‘External Responder’ toggle and switch between processing modes during runtime. This way, local input processing is bypassed and redirected to a custom component which has to be provided to the `GestureInputListener`. Custom responders have to extend and implement `BaseExternalResponder` and are then responsible for mapping the raw input data to a specific gesture type. 
 
 ## Speech Input
 
