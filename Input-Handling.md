@@ -6,6 +6,7 @@ Each component that shall receive input events must implement the appropriate in
 
 The `GestureInputListener` is responsible for managing active gesture sources, evaluating gesture inputs and delegating corresponding gesture input events to the `InputHandler`. It collects press and release events from Mixed Reality Toolkit's `InputManager` and maps them to specific gesture types according to the following table.
 
+<sub>
 <table>
   <thead>
     <tr>
@@ -75,6 +76,7 @@ The `GestureInputListener` is responsible for managing active gesture sources, e
     </tr>
   </tbody>
 </table>
+</sub>
 
 ## Speech Input
 
