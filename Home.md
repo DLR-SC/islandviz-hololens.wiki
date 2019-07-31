@@ -1,5 +1,3 @@
-# IslandViz (for HoloLens) Wiki
-
 Welcome to the IslandViz for HoloLens Wiki! The following pages give an introduction into the project's purpose and provide further reference material for interested readers. Refer to the section <b>Project Documentation</b> for detailed usage information. If you want to contribute, you'll find additional information in the section <b>Development</b>. 
 
 1. [DLR Confluence Wiki](https://wiki.dlr.de/display/SC/Island-viz)<br/>
