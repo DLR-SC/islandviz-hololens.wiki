@@ -4,6 +4,78 @@ Each component that shall receive input events must implement the appropriate in
 
 ## Gesture Input
 
+The `GestureInputListener` is responsible for managing active gesture sources, evaluating gesture inputs and delegating corresponding gesture input events to the `InputHandler`. It collects press and release events from Mixed Reality Toolkit's `InputManager` and maps them to specific gesture types according to the following table.
+
+<table>
+  <thead>
+    <tr>
+      <th>Gesture</th>
+      <th>First Source Presses</th>
+      <th>First Source Releases</th>
+      <th>Second Source Presses</th>
+      <th>Second Source Releases</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>One Hand Tap</td>
+      <td, align="center">1</td>
+      <td, align="center">1</td>
+      <td, align="center">-</td>
+      <td, align="center">-</td>
+    </tr>
+    <tr>
+      <td>Two Hand Tap</td>
+      <td, align="center">1</td>
+      <td, align="center">1</td>
+      <td, align="center">1</td>
+      <td, align="center">1</td>
+    </tr>
+    <tr>
+      <td>One Hand Double Tap</td>
+      <td, align="center">2</td>
+      <td, align="center">2</td>
+      <td, align="center">-</td>
+      <td, align="center">-</td>
+    </tr>
+    <tr>
+      <td>Two Hand Double Tap</td>
+      <td, align="center">2</td>
+      <td, align="center">2</td>
+      <td, align="center">2</td>
+      <td, align="center">2</td>
+    </tr>
+    <tr>
+      <td>One Hand Manipulation Start</td>
+      <td, align="center">1</td>
+      <td, align="center">-</td>
+      <td, align="center">-</td>
+      <td, align="center">-</td>
+    </tr>
+    <tr>
+      <td>Two Hand Manipulation Start</td>
+      <td, align="center">1</td>
+      <td, align="center">-</td>
+      <td, align="center">1</td>
+      <td, align="center">-</td>
+    </tr>
+    <tr>
+      <td>One Hand Manipulation End</td>
+      <td, align="center">-</td>
+      <td, align="center">1</td>
+      <td, align="center">-</td>
+      <td, align="center">-</td>
+    </tr>
+    <tr>
+      <td>Two Hand Manipulation End</td>
+      <td, align="center">-</td>
+      <td, align="center">1</td>
+      <td, align="center">-</td>
+      <td, align="center">1</td>
+    </tr>
+  </tbody>
+</table>
+
 ## Speech Input
 
 The `SpeechInputListener` relies on Unity’s `DictationRecognizer` to convert an audio clip into a text string. An active internet connection is necessary for dictation services. Speech input processing can also be customized by checking the ‘External Responder’ toggle. Then, just like for the `GestureInputListener`, a custom component has to be provided to the `SpeechInputListener` that extends `BaseExternalResponder`. The custom responder component is then responsible for evaluating speech input and determining the appropriate keyword from the set of available keywords. If no custom responder is provided, the `SpeechInputListener` falls back to default input processing by simply matching input strings with all predefined keywords.
