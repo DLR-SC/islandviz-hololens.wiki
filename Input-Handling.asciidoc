@@ -1,3 +1,7 @@
+The input component is based on the https://github.com/microsoft/MixedRealityToolkit-Unity[Mixed Reality Toolkit] and compiles input data for further processing. The +InputHandler+ performs basic input validation and resolves conflicting inputs, enabling users to combine gesture and speech input seamlessly. For example, speech commands can assist users during object alignment using gestures. 
+
+Each component that shall receive input events must implement the appropriate interface. Objects of type +IGestureInputReceiver+ then receive gesture input events and objects of type +ISpeechInputReceiver+ receive speech input events.
+
 = Gesture Input
 
 = Speech Input
