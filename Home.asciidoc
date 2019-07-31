@@ -3,6 +3,7 @@
 * https://wiki.dlr.de/display/SC/Island-viz[DLR confluence wiki]
 * link:goals[Goals]
 * link:architecture[Architecture]
+* link:statemanagement[State Management]
 * link:input-handling[Input Handling]
 * link:sharing[Sharing]
 
