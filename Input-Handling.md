@@ -11,10 +11,10 @@ The `GestureInputListener` is responsible for managing active gesture sources, e
   <thead>
     <tr>
       <th>Gesture</th>
-      <th>First Source Presses</th>
-      <th>First Source Releases</th>
-      <th>Second Source Presses</th>
-      <th>Second Source Releases</th>
+      <th>GS1 Presses</th>
+      <th>GS1 Releases</th>
+      <th>GS2 Presses</th>
+      <th>GS2 Releases</th>
     </tr>
   </thead>
   <tbody>
@@ -75,7 +75,9 @@ The `GestureInputListener` is responsible for managing active gesture sources, e
       <td, align="center">1</td>
     </tr>
   </tbody>
-</table>
+</table> GS1 = Gesture Source One
+
+GS2 = Gesture Source Two
 </sub>
 
 ## Speech Input
