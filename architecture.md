@@ -1,0 +1,1 @@
+The architecture shows the component diagram of integrating IslandViz with a conversational interface. These modules are developed independently so as to facilitate modularity and development.
