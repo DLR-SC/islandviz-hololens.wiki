@@ -4,7 +4,7 @@ Welcome to the IslandViz for HoloLens Wiki! The following pages give an introduc
 
 ## Project Documentation
 
-1. [Full setup](https://github.com/DLR-SC/islandviz-hololens/wiki/full_setup) <br/>
+1. [Full setup](https://github.com/DLR-SC/islandviz-hololens/wiki/Full-setup) <br/>
 2. [Input Handling](https://github.com/DLR-SC/islandviz-hololens/wiki/Input-Handling) <br/>
 3. [Sharing Service](https://github.com/DLR-SC/islandviz-hololens/wiki/Sharing) <br/>
 
