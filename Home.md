@@ -1,14 +1,12 @@
 Welcome to the IslandViz for HoloLens Wiki! The following pages give an introduction into the project's purpose and provide further reference material for interested readers. Refer to the section <b>Project Documentation</b> for detailed usage information. If you want to contribute, you'll find additional information in the section <b>Development</b>. 
 
-1. [DLR Confluence Wiki](https://wiki.dlr.de/display/SC/Island-viz)<br/>
-2. [Project Goals](https://github.com/DLR-SC/islandviz-hololens/wiki/Goals)
+[Project Goals](https://github.com/DLR-SC/islandviz-hololens/wiki/Goals)
 
 ## Project Documentation
 
-1. [Architecture](https://github.com/DLR-SC/islandviz-hololens/wiki/architecture) <br/>
-2. [State Management](https://github.com/DLR-SC/islandviz-hololens/wiki/statemanagement) <br/>
-3. [Input Handling](https://github.com/DLR-SC/islandviz-hololens/wiki/Input-Handling) <br/>
-4. [Sharing Service](https://github.com/DLR-SC/islandviz-hololens/wiki/Sharing) <br/>
+1. [Full setup](https://github.com/DLR-SC/islandviz-hololens/wiki/full_setup) <br/>
+2. [Input Handling](https://github.com/DLR-SC/islandviz-hololens/wiki/Input-Handling) <br/>
+3. [Sharing Service](https://github.com/DLR-SC/islandviz-hololens/wiki/Sharing) <br/>
 
 ## Development
 1. [Development & Contribution](https://github.com/DLR-SC/islandviz-hololens/wiki/Development-&-Contribution)
